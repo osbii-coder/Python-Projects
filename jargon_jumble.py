@@ -84,9 +84,9 @@ print()
 
 if score == ROUNDS:
     print("Perfect!")
-elif score == ROUNDS - 1:
-    print("Nearly perfect!")
 elif score == ROUNDS - 2:
+    print("Nearly perfect!")
+elif score == ROUNDS // 2:
     print("Good effort!")
 else:
     print("Try again. Do you know what a sport is???")
